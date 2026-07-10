@@ -1,8 +1,8 @@
 import React from 'react';
-import ChikmagalurBooking from './components/ChikmagalurBooking';
+import LoginPage from './components/LoginPage';
 
 export default function App() {
   return (
-    <ChikmagalurBooking />
+    <LoginPage />
   );
 }
