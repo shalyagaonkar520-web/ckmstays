@@ -1,0 +1,6 @@
+{
+  "name": "Extreme Travel",
+  "description": "A high-performance modern travel, booking, and ride-hailing app with active trip simulation, real-time dispatch map, wallet, offers, custom admin dashboards, and Gemini support.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
